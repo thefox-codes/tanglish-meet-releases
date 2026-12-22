@@ -5,5 +5,15 @@
     <link>https://github.com/thefox-codes/tanglish-meet-releases</link>
     <description>Update feed for Tamil Meeting Notes (offline Tamil/Tanglish meeting recorder and transcriber).</description>
     <language>en</language>
+    <item>
+        <title>Version 0.1.0</title>
+        <pubDate>Mon, 21 Dec 2026 22:00:14 -0700</pubDate>
+        <sparkle:version>1</sparkle:version>
+        <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+        <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+        <enclosure url="https://github.com/thefox-codes/tanglish-meet-releases/releases/download/v0.1.0/TamilMeetingNotes-0.1.0.zip"
+                   length="3117847" type="application/octet-stream"
+                   sparkle:edSignature="zeYmHpgqHUC0krJye1R0jkBRTqGZf3XC8HEVWpRvUGaK9+D7IZlae1yThLdvgWtwa0mYhzZM9QWrdjkJgF/QCQ=="/>
+    </item>
   </channel>
 </rss>
