@@ -35,5 +35,15 @@
                    length="3343695" type="application/octet-stream"
                    sparkle:edSignature="E6u51JuBQhb2JyXBsS62SjOZkT09XOgJrOIfJoauDZjg3bpUIosngwJrG3VIqC6czlLxBRm7JgCQzc7q1m5aCg=="/>
     </item>
+    <item>
+        <title>Version 0.3.0</title>
+        <pubDate>Tue, 22 Dec 2026 17:09:02 -0700</pubDate>
+        <sparkle:version>4</sparkle:version>
+        <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+        <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+        <enclosure url="https://github.com/thefox-codes/tanglish-meet-releases/releases/download/v0.3.0/TamilMeetingNotes-0.3.0.zip"
+                   length="3416955" type="application/octet-stream"
+                   sparkle:edSignature="pg/MePnLbAS16XilBi/6W6jt1rNsjPGt/OQ/zzp+EOVqI0pSfhn8vvThQ34Du83erXwnKnAnFeVtNQGzccQ4CQ=="/>
+    </item>
   </channel>
 </rss>
